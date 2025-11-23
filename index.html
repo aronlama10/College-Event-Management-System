@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kit Events</title>
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Joti+One&family=Stack+Sans+Text&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="main-head">
+      <div class="left">
+        <img src="images/kit-logo.jpg" alt="" class="kit-logo" />
+        <p class="logo">KIT Events</p>
+      </div>
+      <div class="middle">
+        <nav class="nav1">Home</nav>
+        <nav class="nav2">Events</nav>
+        <nav class="nav3">About</nav>
+        <nav class="nav4">Contact</nav>
+      </div>
+      <div class="right">
+        <a href="signin.html"
+          ><button class="login-btn">
+            Sign In
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 -960 960 960"
+              width="24px"
+              fill="#e3e3e3"
+            >
+              <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z" />
+            </svg>
+          </button>
+        </a>
+        <button class="theme-btn" id="themeToggle">
+          <span id="themeIcon">🌞</span>
+          <span id="themeText">Light</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <h1 class="title">
+        KIT Events Management <br />
+        System
+      </h1>
+      <p class="slogan">
+        "A streamlined platform where administrators share events <br />
+        and students stay informed with ease."
+      </p>
+      <div class="btn">
+        <button class="get-started-btn">
+          Get Started
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#e3e3e3"
+          >
+            <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z" />
+          </svg>
+        </button>
+        <a href="#features"><button class="learn-btn">Learn More</button></a>
+      </div>
+
+      <div class="features" id="features">
+        <h2 class="features-title">Powerful features</h2>
+        <p class="features-slogan">
+          Everything you need to manage college events, clubs,and student
+          engagement in one place.
+        </p>
+        <div class="flex-box">
+          <div class="event">
+            <div class="event-logo">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M580-240q-42 0-71-29t-29-71q0-42 29-71t71-29q42 0 71 29t29 71q0 42-29 71t-71 29ZM200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z"
+                />
+              </svg>
+            </div>
+            <p class="event-title">Event Management</p>
+            <p class="event-slogan">
+              Create, manage, and promote events with powerful tools for
+              registration,coordination, and analytics.
+            </p>
+          </div>
+          <div class="admin">
+            <div class="admin-logo">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"
+                />
+              </svg>
+            </div>
+            <p class="admin-title">Admin Control</p>
+            <p class="admin-slogan">
+              Comprehensive administrative tools for user management, event
+              oversight, and system-wide analytics.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="height"></div> -->
+    </main>
+
+    <script src="scripts/theme.js"></script>
+  </body>
+</html>
