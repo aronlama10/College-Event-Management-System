@@ -1,11 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="styles/signin.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Joti+One&family=Stack+Sans+Text&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="signin-container">
+      <p class="title">Welcome To KIT Events</p>
+      
+      <p class="classification">Sign In or Register to access your dashboard</p>
+      
+      <div class="option">
+        <button class="signin active" id="js-signin">Sign In</button>
+        <button class="register js-register" id="js-register">Register</button>
+      </div>
+
+      <div class="name-row" id="js-name">
+        <label for="name">Name</label>
+        <input type="text" placeholder="Enter your full name">
+      </div>
+
+      <div class="email-row">
+        <label for="email">Email</label>
+        <input type="email" placeholder="student@kit.edu" />
+      </div>
+
+      <div class="password-row">
+        <label for="password">Password</label>
+        <input type="password" placeholder="Enter your password" />
+      </div>
+
+      <button class="signin-btn" id="js-button">Sign In</button>
+    </div>
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/sigin-register.js"></script>
+  </body>
 </html>

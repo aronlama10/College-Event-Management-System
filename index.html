@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kit Events</title>
-    <link rel="stylesheet" href="styles/general.css" />
-    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/home-page/general.css" />
+    <link rel="stylesheet" href="styles/home-page/header.css" />
+    <link rel="stylesheet" href="styles/home-page/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,21 +20,21 @@
         <img src="images/kit-logo.jpg" alt="" class="kit-logo" />
         <p class="logo">KIT Events</p>
       </div>
-      <div class="middle">
+      <!-- <div class="middle">
         <nav class="nav1">Home</nav>
         <nav class="nav2">Events</nav>
         <nav class="nav3">About</nav>
         <nav class="nav4">Contact</nav>
-      </div>
+      </div> -->
       <div class="right">
         <a href="signin.html"
           ><button class="login-btn">
             Sign In
-            <svg
+            <svg class="arrow"
               xmlns="http://www.w3.org/2000/svg"
-              height="24px"
+              height="34px"
               viewBox="0 -960 960 960"
-              width="24px"
+              width="34px"
               fill="#e3e3e3"
             >
               <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z" />
@@ -99,6 +100,7 @@
               registration,coordination, and analytics.
             </p>
           </div>
+
           <div class="admin">
             <div class="admin-logo">
               <svg
@@ -119,12 +121,35 @@
               oversight, and system-wide analytics.
             </p>
           </div>
+
+          <div class="stay-updated">
+            <div class="stay-updated-logo">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v255l-80 80v-175H200v400h248l80 80H200Zm0-560h560v-80H200v80Zm0 0v-80 80ZM662-60 520-202l56-56 85 85 170-170 56 57L662-60Z"
+                />
+              </svg>
+            </div>
+            <p class="stay-updated-title">Stay Updated</p>
+            <p class="stay-updated-slogan">
+              Never miss out on KIT College's activities, Programs, Events, and workshops. Also get informed everyday about Events
+            </p>
+          </div>
         </div>
       </div>
 
       <!-- <div class="height"></div> -->
     </main>
 
+    <footer class="footer">
+      <p>&#169; KIT Events. All rights reserved</p>
+    </footer>
     <script src="scripts/theme.js"></script>
   </body>
 </html>

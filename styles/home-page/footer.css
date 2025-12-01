@@ -1,0 +1,19 @@
+.footer {
+    margin-top: 60px;
+    width: 100%;
+    padding: 20px 0;
+    color: var(--text-secondary);
+    font-family: 'Stack Sans Text', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 600px) {
+  .footer {
+    margin-top: 40px;    
+    padding: 14px 0;       
+    font-size: 14px;       
+    text-align: center;    
+  }
+}

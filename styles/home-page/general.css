@@ -15,6 +15,7 @@
   --learn-color: #e9ecef;
   --accent-hover: #5a9eff;
   --header-shadow: rgba(0, 0, 0, 0.3);
+  --button-shadow: rgba(256, 256, 256, 0.8);
 }
 [data-theme="Light"] {
   --bg-primary: #ffffff;
@@ -28,6 +29,7 @@
   --accent-hover: #0b5ed7;
   --header-color: #131921;
   --header-shadow: rgba(0, 0, 0, 0.1);
+  --button-shadow: rgba(0, 0, 0, 0.8);
 }
 
 body {
@@ -77,7 +79,7 @@ body {
   font-size: 20px;
   font-family: 'Stack Sans Text', sans-serif;
   border-radius: 10px;
-  border: 2px solid var(--text-primary);
+  /* border: 2px solid var(--text-primary); */
   /* padding: 5px 12px; */
   width: 160px;
   height: 50px;
@@ -86,10 +88,9 @@ body {
   align-items: center;
   font-size: 20px;
   font-family: 'Stack Sans Text', sans-serif;
-  border-radius: 10px;
   border: 2px solid #3d8bfd;
   transition: all 0.25s ease-in-out;
-  box-shadow: 0 0 4px var(--bg-secondary);
+  box-shadow: 0 0 4px var(--accent-color);
   cursor: pointer;
 }
 .get-started-btn:hover, .learn-btn:hover {
@@ -110,7 +111,7 @@ body {
   border-radius: 10px;
   border: 2px solid var(--learn-color);
   transition: all 0.25s ease-in-out;
-  box-shadow: 0 0 4px var(--bg-secondary);
+  box-shadow: 0 0 4px var(--text-primary);
   cursor: pointer;
 }
 
@@ -132,7 +133,7 @@ body {
   align-items: center;
   gap: 50px;
 }
-.event, .admin {
+.event, .admin, .stay-updated {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -146,12 +147,13 @@ body {
   background-color: var(--bg-secondary);
   transition: all 0.25s ease-in-out;
 }
-.event:hover, .admin:hover {
+
+.event:hover, .admin:hover, .stay-updated:hover {
   transform: translateY(-15px);
   box-shadow: 0 4px 6px var(--text-primary);
   /* border: none; */
 }
-.event-logo, .admin-logo {
+.event-logo, .admin-logo, .stay-updated-logo {
   background-color: #1a1a1a;
   border-radius: 50%;
   width: 50px;
@@ -161,13 +163,13 @@ body {
   align-items: center;
   margin-bottom: 20px;
 }
-.event-title, .admin-title {
+.event-title, .admin-title, .stay-updated-title {
   margin-bottom: 20px;
   font-size: 20px;
   font-weight: bold;
   color: var(--text-primary);
 }
-.event-slogan, .admin-slogan {
+.event-slogan, .admin-slogan, .stay-updated-slogan {
   color: var(--text-secondary);
   font-size: 18px;
 }
@@ -178,4 +180,8 @@ body {
 
 a {
   text-decoration: none;
+}
+
+@media (max-width: 1030px) {
+  
 }
